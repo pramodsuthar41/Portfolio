@@ -1,4 +1,3 @@
-import React from "react";
 import { ArrowUpRight, ExternalLink } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
 
